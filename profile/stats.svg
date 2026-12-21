@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Julian Xhokaxhiu&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1402, Total Commits  (last year) : 1424, Total PRs: 357, Total Issues: 421, Contributed to (last year): 41</desc>
+        <desc id="descId">Total Stars Earned: 1405, Total Commits  (last year) : 1439, Total PRs: 357, Total Issues: 421, Contributed to (last year): 41</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 4.6569316594342425;
+        stroke-dashoffset: 4.618068152854521;
       }
     }
   
